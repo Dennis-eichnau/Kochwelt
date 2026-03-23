@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kochwelt</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&family=Edu+AU+VIC+WA+NT+Pre:wght@400..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Pinyon+Script&family=Raleway:ital,wght@0,100..900;1,100..900&family=Sixtyfour+Convergence&family=Viga&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="header.css" />
+    <link rel="stylesheet" href="table.css" />
+    <link rel="stylesheet" href="button.css" />
+    <link rel="stylesheet" href="footer.css"/>
+    <link rel="icon" type="image/png" href="img/logo_small.png"/>
+  </head>
+  <body>
+    <section id="sections">
+      <header class="header">
+        <a href="index.html">
+          <img onclick="" src="./img/logo.png" alt="" class="image1"
+        /></a>
+        <a href="index.html">
+          <img onclick="" src="img/logo_small.png" alt="" class="image2"
+        /></a>
+
+        <div class="nav-link">
+          <a href="index.html">Start</a>
+          <a href="Salat.html">Rezept des Tages</a>
+          <a href="kontakt.html">Kontakt</a>
+          <a href="impressum.html">Impressum</a>
+        </div>
+        <header>
+          <button onclick="toggleRespMenu()" id="open_menu">open menu</button>
+        </header>
+        <div id="resp_menu" class="resp_menu_box resp_menu_closed">
+          <a href="index.html">Start</a>
+          <a href="Salat.html">Rezept des Tages</a>
+          <a href="kontakt.html">Kontakt</a>
+          <a href="impressum.html">Impressum</a>
+        </div>
+        <script src="resp_menu.js"></script>
+      </header>
+        <script src="resp_menu.js"></script>
+      </header>
+      </header>
+
+      <div class="section-spotlight-uros">
+
+        
+          <h1>Waffel</h1>
+    <p>
+      Waffel, Frühstück, Herz.
+    </p>
+
+
+
+
+        <div class="icons-wrapper">
+          <img id="foto-img" src="./img/waffle.jpg" alt="" />
+          
+          <div class="icon-all">
+            <div class="icons"><img src="img/brain-solid.svg" alt="">simpel</div>
+            <div class="icons"><img src="img/clock-regular.svg" alt="">15 Minuten</div>
+            <div class="icons"><img src="img/calendar-alt-regular.svg" alt="">03.12.2024</div>
+          </div>
+        </div>
+
+        
+        
+        
+      </div>
+      <div class="background-line"></div>
+      <div class="calculator">
+        <label for="Portion">Portion:  
+          <input type="number" name="Portion" id="Portion" value="1" min="1" max="20" required pattern="" /></label>
+          <button id="submitButton">Berechnen</button>
+      </div>
+
+      <table id="recipe">
+      <tr>
+        <td>Ei(er)</td>
+        <td id="EierAmount">3</td>
+      </tr>
+      <tr>
+        <td>Zucker</td>
+        <td id="ZuckerAmount">125 g </td>
+      </tr>
+      <tr>
+        <td>Vanillezucker</td>
+        <td id="VanillezuckerAmount">1</td>
+      </tr>
+      <tr>
+        <td>Margarine</td>
+        <td id="MargarineAmount">125</td>
+      </tr>
+      <tr>
+        <td>Backpulver</td>
+        <td id="BackpulverAmount">1</td>
+      </tr>
+      <tr>
+        <td>Mehl</td>
+        <td id="MehlAmount">250</td>
+      </tr>
+      <tr>
+        <td>Milch</td>
+        <td id="MilchAmount">250</td>
+      </tr>
+      <tr>
+        <td>Salz</td>
+        <td id="SalzAmount">1</td>
+      </tr>
+    </table>
+    <script src="./kadir.js"></script>
+
+    <div class="zubereitung">
+      <h2 >Zubereitung</h2>
+      <div class="icon-all-description">
+        <div class="icons"><img src="img/clock-regular.svg" alt="">Vorbereitung 10</div>
+        <div class="icons"><img src="img/clock-regular.svg" alt="">15 Minuten</div>
+      </div>
+      
+      <div>
+        <h3 id="abstand">Zubereitung:</h3>
+        <ol>
+          <li>Die Eier, den Zucker und den Vanillezucker mit einem Handrührgerät auf höchster Stufe verrühren.</li>
+          <li>Anschließend die Margarine hinzufügen und kurz verrühren.</li>
+          <li>Das Backpulver, das Mehl, die Milch und das Salz gemeinsam hinzufügen, gut mixen.</li>
+          <li>Den Teig portionsweise im gefetteten Waffeleisen goldgelb backen.</li>
+        </ol>
+
+        <h2 id="abstand">Tipp:</h2>
+        <p id="abstand">Die Waffeln nicht pur genießen! Beim Servieren auf die warmen Waffeln Konfitüren (z.B. Kirsch oder Aprikosen), Nutella, Puderzucker oder Zimtzucker geben. <br> 
+          Wer die Beilage selber machen möchte, kann auch ein Glas Sauerkirschen in einen Topf geben, etwas Speisestärke und Zucker hinzufügen. <br>
+           Die ganz Raffinierten rühren in den Teig schon den Extrawunsch ein, z.B. Nutella, Kakao oder Äpfel.</p>
+
+        <p id="abstand"><strong>Reicht für ca. 10 Waffeln.</strong></p>
+      </div>
+    </div>
+
+    <div class="erstellt">
+      <h4>Rezept erstellt von:</h4>
+      <img src="img/1.JPG">Kadir Saliu</img>
+
+    </div>
+
+    
+    <div class="footer">
+      <div>
+        <a href="index.html">
+          <img onclick="" class="footer-logo" src="./img/logo.png" alt=""
+        /></a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/?_rdr" target="_blank"
+          ><img class="footer-social" src="./img/facebook_white.png" alt=""
+        /></a>
+        <a href="https://www.instagram.com/" target="_blank"
+          ><img class="footer-social" src="./img/instagram_white.png" alt=""
+        /></a>
+        <a href="https://x.com/?lang=en" target="_blank"
+          ><img class="footer-social" src="./img/twitter_white.png" alt=""
+        /></a>
+      </div>
+    </div>
+  </body>
+</html>

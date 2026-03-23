@@ -1,0 +1,17 @@
+.resp_menu_box {
+  display: flex;
+  flex-direction: column;
+  top: 0;
+  right: 0;
+  background-color: rgb(146, 136, 136);
+  width: 180px;
+  height: 350px;
+
+  position: absolute;
+  transition: all 350ms ease-in-out;
+}
+
+.resp_menu_closed {
+  transform: translatey(-100%);
+  overflow-x: hidden;
+}
